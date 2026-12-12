@@ -2,7 +2,7 @@
   "name": "file-last-modified-date-time",
   "displayName": "File Last Modified Date and Time",
   "description": "Display the file's last modified date and time in the status bar",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "publisher": "urosevic",
   "pricing": "Free",
   "engines": {

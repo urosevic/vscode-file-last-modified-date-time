@@ -207,9 +207,3 @@ Default configuration is:
 * `file-last-modified-date-time.prefix`: `Last Modified`
 * `file-last-modified-date-time.locale`: `en`
 * `file-last-modified-date-time.dateTimeFormat`: `MM/DD/YYYY h:m:s a`
-
-## Release Notes
-
-### 1.0.0
-
-Initial release

@@ -8,3 +8,12 @@ vsc-extension-quickstart.md
 **/*.map
 **/eslint.config.mjs
 **/.vscode-test.*
+node_modules/dayjs/esm/**
+node_modules/**/*.d.ts
+node_modules/**/CHANGELOG.md
+node_modules/**/README.md
+node_modules/dayjs/.editorconfig
+node_modules/dayjs/plugin/**
+!node_modules/dayjs/plugin/localizedFormat.js
+!node_modules/dayjs/plugin/advancedFormat.js
+!node_modules/dayjs/plugin/updateLocale.js
